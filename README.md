@@ -1,5 +1,5 @@
 # .github
-Organization-wide GitHub community health files and templates for QOAX repositories
+Organization-wide GitHub community health files and templates for Qoax repositories
 
 ## Commit messages
 
